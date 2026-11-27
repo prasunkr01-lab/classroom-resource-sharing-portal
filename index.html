@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Classroom Resource Portal - Browse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Classroom Resource Sharing Portal</h1>
+    <nav>
+      <a href="index.html" class="active">Browse Resources</a>
+      <a href="upload.html">Share Resource</a>
+      <a href="bookmarks.html">Bookmarks</a>
+      <a href="moderation.html">Moderation</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Search &amp; Browse Academic Resources</h2>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search by title, course, or author...">
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Notes">Notes</option>
+        <option value="Links">Links</option>
+        <option value="Templates">Templates</option>
+        <option value="Study Resources">Study Resources</option>
+      </select>
+      <select id="courseFilter">
+        <option value="All">All Courses</option>
+      </select>
+      <button type="button" id="clearBtn">Clear Filters</button>
+    </div>
+
+    <div id="statusMsg"></div>
+    <div id="resourceList"></div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

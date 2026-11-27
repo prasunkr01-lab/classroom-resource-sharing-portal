@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Moderation - Classroom Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Classroom Resource Sharing Portal</h1>
+    <nav>
+      <a href="index.html">Browse Resources</a>
+      <a href="upload.html">Share Resource</a>
+      <a href="bookmarks.html">Bookmarks</a>
+      <a href="moderation.html" class="active">Moderation</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Resource Moderation Queue</h2>
+    <div class="controls">
+      <select id="statusFilter">
+        <option value="needs_review">Pending &amp; Flagged</option>
+        <option value="approved">Approved</option>
+        <option value="all">All Resources</option>
+      </select>
+      <button type="button" id="resetBtn">Reset Demo Data</button>
+    </div>
+
+    <div id="modMsg"></div>
+    <div id="modList"></div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="moderation.js"></script>
+</body>
+</html>

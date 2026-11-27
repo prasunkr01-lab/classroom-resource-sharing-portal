@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Share Resource - Classroom Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Classroom Resource Sharing Portal</h1>
+    <nav>
+      <a href="index.html">Browse Resources</a>
+      <a href="upload.html" class="active">Share Resource</a>
+      <a href="bookmarks.html">Bookmarks</a>
+      <a href="moderation.html">Moderation</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Upload or Link a Study Resource</h2>
+    <div id="uploadMsg"></div>
+
+    <form id="uploadForm">
+      <div class="form-group">
+        <label for="title">Resource Title *</label>
+        <input type="text" id="title" required placeholder="e.g., Operating Systems Unit 2 Notes">
+      </div>
+
+      <div class="form-group">
+        <label for="category">Category *</label>
+        <select id="category" required>
+          <option value="Notes">Notes</option>
+          <option value="Links">Links</option>
+          <option value="Templates">Templates</option>
+          <option value="Study Resources">Study Resources</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="course">Course Tag *</label>
+        <input type="text" id="course" required placeholder="e.g., CS101, MATH201, PHY102">
+      </div>
+
+      <div class="form-group">
+        <label for="author">Your Name (Student / Faculty) *</label>
+        <input type="text" id="author" required placeholder="e.g., Prof. Rao or A. Singh">
+      </div>
+
+      <div class="form-group">
+        <label for="url">Resource Link (optional if uploading a file)</label>
+        <input type="url" id="url" placeholder="https://example.com/resource">
+      </div>
+
+      <div class="form-group">
+        <label for="fileInput">Attach File Metadata (optional)</label>
+        <input type="file" id="fileInput">
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description *</label>
+        <textarea id="description" rows="4" required placeholder="Briefly describe what this resource covers..."></textarea>
+      </div>
+
+      <button type="submit" class="primary">Submit Resource</button>
+    </form>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="upload.js"></script>
+</body>
+</html>
