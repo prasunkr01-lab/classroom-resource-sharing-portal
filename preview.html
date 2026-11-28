@@ -18,13 +18,58 @@
   </header>
 
   <main>
-    <h2>Resource Metadata Preview</h2>
-    <div id="previewMsg"></div>
-    <div id="previewContainer"></div>
-    <p><a href="index.html" class="btn">Back to Browse</a></p>
+    <section class="info-box">
+      <strong>Metadata Inspection:</strong> Review author details, upload date, file info, external link, and peer ratings before opening or bookmarking a resource.
+    </section>
+
+    <section>
+      <h2>Resource Metadata Preview</h2>
+      <div id="msg"></div>
+      <div id="pMissing" style="display:none;"><p>Resource not found.</p></div>
+      <div id="pBox">
+        <table>
+          <tr><th>Title</th><td id="pTitle">-</td></tr>
+          <tr><th>Category</th><td id="pCat">-</td></tr>
+          <tr><th>Course Tag</th><td id="pCourse">-</td></tr>
+          <tr><th>Uploaded By</th><td id="pBy">-</td></tr>
+          <tr><th>Date</th><td id="pDate">-</td></tr>
+          <tr><th>Status</th><td><span class="status" id="pSt">-</span></td></tr>
+          <tr><th>Average Rating</th><td id="pRate">-</td></tr>
+          <tr><th>External Link</th><td id="pLink">-</td></tr>
+          <tr><th>Attached File</th><td id="pFile">-</td></tr>
+          <tr><th>Description</th><td id="pDesc">-</td></tr>
+        </table>
+        <div class="controls">
+          <label for="rSel">Rate:</label>
+          <select id="rSel">
+            <option value="5">5 - Excellent</option>
+            <option value="4">4 - Good</option>
+            <option value="3">3 - Average</option>
+            <option value="2">2 - Poor</option>
+            <option value="1">1 - Not Useful</option>
+          </select>
+          <button type="button" class="primary" id="rateBtn">Submit Rating</button>
+          <button type="button" id="bmBtn">Bookmark</button>
+          <button type="button" id="repBtn">Report</button>
+        </div>
+      </div>
+      <p><a href="index.html" class="btn">Back to Browse</a></p>
+    </section>
+
+    <section class="info-box">
+      <h3>Rating &amp; Reporting Guide</h3>
+      <ul>
+        <li><strong>5 - Excellent:</strong> Accurate, complete, and well-organized study material.</li>
+        <li><strong>3 - Average:</strong> Useful overview, though minor details may be missing.</li>
+        <li><strong>Report:</strong> Sends broken links or off-topic submissions back to the Moderation queue.</li>
+      </ul>
+    </section>
   </main>
 
-  <script src="data.js"></script>
-  <script src="preview.js"></script>
+  <footer>
+    <p>Classroom Resource Sharing Portal &bull; Team EduShare (Course 326)</p>
+  </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>

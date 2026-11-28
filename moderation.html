@@ -18,21 +18,40 @@
   </header>
 
   <main>
-    <h2>Resource Moderation Queue</h2>
-    <div class="controls">
-      <select id="statusFilter">
-        <option value="needs_review">Pending &amp; Flagged</option>
-        <option value="approved">Approved</option>
-        <option value="all">All Resources</option>
-      </select>
-      <button type="button" id="resetBtn">Reset Demo Data</button>
-    </div>
+    <section class="info-box">
+      <strong>Faculty &amp; Moderator Review:</strong> Verify newly submitted resources before publishing them to Browse, inspect flagged reports, or remove invalid entries.
+    </section>
 
-    <div id="modMsg"></div>
-    <div id="modList"></div>
+    <section>
+      <h2>Resource Moderation Queue</h2>
+      <div class="controls">
+        <select id="mFilter">
+          <option value="needs">Pending &amp; Flagged</option>
+          <option value="approved">Approved</option>
+          <option value="all">All Resources</option>
+        </select>
+        <button type="button" id="resetBtn">Reset Demo Data</button>
+      </div>
+      <div id="msg"></div>
+      <div id="mList">
+        <p>Loading moderation queue...</p>
+      </div>
+    </section>
+
+    <section class="info-box">
+      <h3>Moderation Actions</h3>
+      <ul>
+        <li><strong>Approve:</strong> Publishes the resource immediately to the Browse &amp; Search page.</li>
+        <li><strong>Flag:</strong> Hides a reported or questionable item from Browse until reviewed.</li>
+        <li><strong>Delete:</strong> Permanently removes an invalid or duplicate submission.</li>
+      </ul>
+    </section>
   </main>
 
-  <script src="data.js"></script>
-  <script src="moderation.js"></script>
+  <footer>
+    <p>Classroom Resource Sharing Portal &bull; Team EduShare (Course 326)</p>
+  </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>

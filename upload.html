@@ -18,55 +18,73 @@
   </header>
 
   <main>
-    <h2>Upload or Link a Study Resource</h2>
-    <div id="uploadMsg"></div>
+    <section class="info-box">
+      <strong>Submission Policy:</strong> All new uploads and links enter the Moderation Queue as <em>Pending</em> so faculty or moderators can verify accuracy and formatting before publishing.
+    </section>
 
-    <form id="uploadForm">
-      <div class="form-group">
-        <label for="title">Resource Title *</label>
-        <input type="text" id="title" required placeholder="e.g., Operating Systems Unit 2 Notes">
-      </div>
+    <section>
+      <h2>Upload or Link a Study Resource</h2>
+      <div id="msg"></div>
 
-      <div class="form-group">
-        <label for="category">Category *</label>
-        <select id="category" required>
-          <option value="Notes">Notes</option>
-          <option value="Links">Links</option>
-          <option value="Templates">Templates</option>
-          <option value="Study Resources">Study Resources</option>
-        </select>
-      </div>
+      <form id="uForm">
+        <div class="form-group">
+          <label for="title">Resource Title *</label>
+          <input type="text" id="title" required placeholder="e.g., Operating Systems Unit 2 Notes">
+        </div>
 
-      <div class="form-group">
-        <label for="course">Course Tag *</label>
-        <input type="text" id="course" required placeholder="e.g., CS101, MATH201, PHY102">
-      </div>
+        <div class="form-group">
+          <label for="cat">Category *</label>
+          <select id="cat" required>
+            <option value="Notes">Notes</option>
+            <option value="Links">Links</option>
+            <option value="Templates">Templates</option>
+            <option value="Study Resources">Study Resources</option>
+          </select>
+        </div>
 
-      <div class="form-group">
-        <label for="author">Your Name (Student / Faculty) *</label>
-        <input type="text" id="author" required placeholder="e.g., Prof. Rao or A. Singh">
-      </div>
+        <div class="form-group">
+          <label for="course">Course Tag *</label>
+          <input type="text" id="course" required placeholder="e.g., CS101, MATH201, PHY102">
+        </div>
 
-      <div class="form-group">
-        <label for="url">Resource Link (optional if uploading a file)</label>
-        <input type="url" id="url" placeholder="https://example.com/resource">
-      </div>
+        <div class="form-group">
+          <label for="by">Your Name (Student / Faculty) *</label>
+          <input type="text" id="by" required placeholder="e.g., Prof. Rao or A. Singh">
+        </div>
 
-      <div class="form-group">
-        <label for="fileInput">Attach File Metadata (optional)</label>
-        <input type="file" id="fileInput">
-      </div>
+        <div class="form-group">
+          <label for="url">Resource Link (optional if attaching a file)</label>
+          <input type="url" id="url" placeholder="https://example.com/resource">
+        </div>
 
-      <div class="form-group">
-        <label for="description">Description *</label>
-        <textarea id="description" rows="4" required placeholder="Briefly describe what this resource covers..."></textarea>
-      </div>
+        <div class="form-group">
+          <label for="file">Attach File Metadata (optional)</label>
+          <input type="file" id="file">
+        </div>
 
-      <button type="submit" class="primary">Submit Resource</button>
-    </form>
+        <div class="form-group">
+          <label for="desc">Description *</label>
+          <textarea id="desc" rows="4" required placeholder="Briefly describe topics covered and who this helps..."></textarea>
+        </div>
+
+        <button type="submit" class="primary">Submit Resource</button>
+      </form>
+    </section>
+
+    <section class="info-box">
+      <h3>Tips for Clear Resource Sharing</h3>
+      <ul>
+        <li>Include the official course code (such as <code>CS101</code> or <code>PHY102</code>) in the Course Tag field.</li>
+        <li>Write a concise summary of covered chapters or units in the description.</li>
+        <li>Double-check external URLs so classmates can open them without broken links.</li>
+      </ul>
+    </section>
   </main>
 
-  <script src="data.js"></script>
-  <script src="upload.js"></script>
+  <footer>
+    <p>Classroom Resource Sharing Portal &bull; Team EduShare (Course 326)</p>
+  </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>

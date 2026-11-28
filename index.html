@@ -18,28 +18,58 @@
   </header>
 
   <main>
-    <h2>Search &amp; Browse Academic Resources</h2>
+    <section class="info-box">
+      <strong>Welcome to the Academic Hub:</strong> Search verified lecture notes, study templates, useful links, and exam checklists shared by students and faculty across courses.
+    </section>
 
-    <div class="controls">
-      <input type="text" id="searchInput" placeholder="Search by title, course, or author...">
-      <select id="categoryFilter">
-        <option value="All">All Categories</option>
-        <option value="Notes">Notes</option>
-        <option value="Links">Links</option>
-        <option value="Templates">Templates</option>
-        <option value="Study Resources">Study Resources</option>
-      </select>
-      <select id="courseFilter">
-        <option value="All">All Courses</option>
-      </select>
-      <button type="button" id="clearBtn">Clear Filters</button>
-    </div>
+    <section>
+      <h2>Search &amp; Browse Approved Resources</h2>
+      <div class="controls">
+        <input type="text" id="q" placeholder="Search by title, course tag, author, or keyword...">
+        <select id="cat">
+          <option value="All">All Categories</option>
+          <option value="Notes">Notes</option>
+          <option value="Links">Links</option>
+          <option value="Templates">Templates</option>
+          <option value="Study Resources">Study Resources</option>
+        </select>
+        <select id="course">
+          <option value="All">All Courses</option>
+        </select>
+        <button type="button" id="clearBtn">Clear Filters</button>
+      </div>
+      <div id="msg"></div>
+      <div id="list">
+        <article class="card">
+          <h3>CS101 Data Structures Notes</h3>
+          <div class="meta"><span class="tag">Notes</span><span class="tag">CS101</span>By Prof. Sharma | Rating: 4.7 / 5 (3)</div>
+          <p>Arrays, linked lists, stacks, queues, trees, and graph traversal.</p>
+          <div class="actions"><a class="btn primary" href="preview.html?id=1">Preview Metadata</a></div>
+        </article>
+        <article class="card">
+          <h3>Lab Report Template</h3>
+          <div class="meta"><span class="tag">Templates</span><span class="tag">PHY102</span>By A. Verma | Rating: 4.0 / 5 (2)</div>
+          <p>Standard template for physics lab reports and observation tables.</p>
+          <div class="actions"><a class="btn primary" href="preview.html?id=2">Preview Metadata</a></div>
+        </article>
+      </div>
+    </section>
 
-    <div id="statusMsg"></div>
-    <div id="resourceList"></div>
+    <section class="info-box">
+      <h3>Supported Resource Categories</h3>
+      <ul>
+        <li><strong>Notes:</strong> Lecture summaries, unit handouts, and cheat sheets.</li>
+        <li><strong>Links:</strong> Curated tutorials, documentation, and interactive visualizers.</li>
+        <li><strong>Templates:</strong> Lab report formats, project outlines, and citation sheets.</li>
+        <li><strong>Study Resources:</strong> Midterm checklists, practice sets, and revision guides.</li>
+      </ul>
+    </section>
   </main>
 
-  <script src="data.js"></script>
-  <script src="home.js"></script>
+  <footer>
+    <p>Classroom Resource Sharing Portal &bull; Team EduShare (Course 326) &bull; Prasun Kumar (12603982), Pothala Shyam Sudheer (12618323), Thangeti Samreen Sumaiah (12618693)</p>
+  </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
